@@ -1,0 +1,35 @@
+<div class="form-container">
+
+  <h1>Register</h1>
+
+  <form>
+
+    <label>Full Name</label>
+    <input type="text" #name>
+
+    <label>Address</label>
+    <input type="text" #address>
+
+    <label>Pincode</label>
+    <input type="text" #pincode>
+
+    <label>Date of Birth</label>
+    <input type="date" #dob>
+
+    <label>Email ID</label>
+    <input type="email" #email>
+
+    <label>Password</label>
+    <input type="password" #password>
+
+    <label>Confirm Password</label>
+    <input type="password" #confirmPassword>
+
+    <button type="button"
+      (click)="register(name.value, address.value, pincode.value, dob.value, email.value, password.value)">
+      Register
+    </button>
+
+  </form>
+
+</div>

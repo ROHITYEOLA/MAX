@@ -1,0 +1,89 @@
+/* 🌑 Background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f0f0f, #1a1a2e);
+  color: #0f0f0f;
+}
+
+/* 📦 Container */
+.form-container {
+  width: 90%;
+  max-width: 900px;
+  margin: 50px auto;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 35px 45px;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+}
+
+/* 🏷 Title */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 600;
+  color: #00d4ff;
+}
+
+/* 🧾 Labels */
+label {
+  display: block;
+  margin-top: 18px;
+  font-size: 14px;
+  color: #5f0d0d;
+}
+
+/* ✏ Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: none;
+  border-bottom: 2px solid #555;
+  outline: none;
+  font-size: 14px;
+  background: transparent;
+  color: #28199b;
+  transition: 0.3s;
+}
+
+/* Placeholder */
+input::placeholder {
+  color: #777;
+}
+
+/* Focus effect (glow line) */
+input:focus {
+  border-bottom: 2px solid #00d4ff;
+  box-shadow: 0 2px 8px rgba(0, 212, 255, 0.5);
+}
+
+/* 🔘 Button */
+button {
+  margin-top: 30px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #00d4ff, #0072ff);
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+/* Hover */
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(0, 212, 255, 0.6);
+}
+
+/* Optional divider */
+hr {
+  margin: 30px 0;
+  border: none;
+  height: 1px;
+  background: #333;
+}
